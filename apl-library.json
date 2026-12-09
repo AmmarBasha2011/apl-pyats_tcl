@@ -1,20 +1,20 @@
 {
-  "name": "pyats_tcl",
-  "package": "pyats.tcl",
-  "version": "1.0.0",
-  "title": "مكتبة pyats_tcl — مكتبة pyats للغة APL للغة APL",
-  "description": "مكتبة pyats للغة APL. كلمات عربية للغة APL تلف حزمة pyats.",
-  "entry": "pyats_tcl_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyats.tcl"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyats_tcl"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyats_tcl"
+ "name": "pyats_tcl",
+ "package": "pyats.tcl",
+ "version": "1.0.0",
+ "title": "مكتبة pyats_tcl للغة APL",
+ "description": "مكتبة pyats للغة APL. كلمات عربية للغة APL تلف حزمة pyats.",
+ "entry": "pyats_tcl_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyats.tcl"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyats_tcl"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyats_tcl"
 }
